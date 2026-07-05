@@ -2,7 +2,15 @@
 
 **Date**: July 2026  
 **Status**: Production-Ready MVP  
-**Architecture**: Monorepo (Next.js 15, FastAPI, PostgreSQL pgvector)
+**Repository**: [https://github.com/Adeel56/Full_RAG_Pipeline_APP](https://github.com/Adeel56/Full_RAG_Pipeline_APP)
+
+## 🛠️ Technologies Used (Resume Context)
+- **Languages**: TypeScript, Python, SQL, HTML/CSS
+- **Frontend**: React, Next.js 15 (App Router), Tailwind CSS, Framer Motion, Apollo Client (GraphQL)
+- **Backend**: FastAPI, Python 3.12, Strawberry (GraphQL), SQLAlchemy, AsyncPG
+- **Database & Storage**: PostgreSQL, `pgvector` (for high-dimensional vector embeddings)
+- **AI & Machine Learning**: OpenRouter API, Ollama (Local LLMs), OpenAI SDK, Sentence Transformers, Reciprocal Rank Fusion (RRF), GraphRAG (Knowledge Graphs)
+- **Infrastructure**: Docker, Docker Compose, Git (Monorepo architecture)
 
 ## 📌 Executive Summary
 The Ultimate RAG (Retrieval-Augmented Generation) Engine is a complete architectural overhaul and feature expansion of the legacy `omnisource` codebase. The project was transformed from a scattered set of scripts into a modern, enterprise-grade Monorepo. 
